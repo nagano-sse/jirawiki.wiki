@@ -44,3 +44,5 @@
 ***
 
 [各ステータスの必須項目一覧](https://github.com/nagano-sse/jirawiki/wiki/%E5%90%84%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9%E3%81%AE%E5%BF%85%E9%A0%88%E9%A0%85%E7%9B%AE%E4%B8%80%E8%A6%A7)
+***
+<img width="1000" alt="Image" src="https://github.com/user-attachments/assets/99cafa4c-d29d-4426-a30d-b08c5309927c" />
