@@ -5,6 +5,8 @@
 
 [2. 物件基本情報の更新する](https://github.com/nagano-sse/jirawiki/wiki/%E2%85%A0-%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%E3%81%AE%E7%AE%A1%E7%90%86#2-%E7%89%A9%E4%BB%B6%E5%9F%BA%E6%9C%AC%E6%83%85%E5%A0%B1%E3%81%AE%E6%9B%B4%E6%96%B0%E3%81%99%E3%82%8B)
 
+[3. 課題を削除する](https://github.com/nagano-sse/jirawiki/wiki/%E2%85%A0-%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC%E3%81%AE%E7%AE%A1%E7%90%86#3-%E8%AA%B2%E9%A1%8C%E3%82%92%E5%89%8A%E9%99%A4%E3%81%99%E3%82%8B)
+
 
 ***
 Ⅱ 取得買付プロジェクト
